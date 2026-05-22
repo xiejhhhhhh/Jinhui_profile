@@ -2,7 +2,7 @@
 
 This folder contains a static bilingual homepage designed for GitHub Pages at:
 
-https://xiejhhhhhh.github.io
+[https://xiejhhhhhh.github.io](https://xiejhhhhhh.github.io/Jinhui_profile/)
 
 ## Files
 
