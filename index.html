@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jinray Xie | Xie Jinhui</title>
+    <meta
+      name="description"
+      content="Jinray Xie personal homepage: AI agent builder, cyberpunk earth player, research workflow maker."
+    />
+    <link
+      rel="icon"
+      href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="%23070912"/><path d="M14 18h12v28H14v-6h6V24h-6zM38 18h12v6h-8v5h7v6h-7v11H36V18z" fill="%2300f5ff"/><path d="M10 52h44" stroke="%23ff2bd6" stroke-width="4"/></svg>'
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="https://unpkg.com/globe.gl" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="scanline" aria-hidden="true"></div>
+    <div class="shell">
+      <aside class="sidebar" aria-label="Primary">
+        <a class="brand" href="#top" aria-label="Jinray Xie home">
+          <span class="brand-mark">JX</span>
+          <span>
+            <strong data-i18n="brand.name">谢锦晖 · Jinray</strong>
+            <small data-i18n="brand.role">Earth Needs Fearless Player</small>
+          </span>
+        </a>
+
+        <nav class="nav">
+          <a href="#profile" data-i18n="nav.profile">总览</a>
+          <a href="#science" data-i18n="nav.science">AI4S</a>
+          <a href="#earth" data-i18n="nav.earth">地球 online</a>
+          <a href="#cyber" data-i18n="nav.cyber">赛博永生</a>
+          <a href="#contact" data-i18n="nav.contact">联系</a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button class="icon-button" type="button" id="themeToggle" aria-label="Toggle theme">
+            <i data-lucide="moon"></i>
+          </button>
+          <div class="language-switch" role="group" aria-label="Language">
+            <button type="button" class="active" data-lang="zh">中文</button>
+            <button type="button" data-lang="en">EN</button>
+          </div>
+        </div>
+      </aside>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="hero.eyebrow">ENFP! Earth Needs Fearless Player!!!</p>
+            <h1 id="hero-title">
+              <span data-i18n="hero.name">谢锦晖</span>
+              <small data-i18n="hero.alias">Jinray Xie</small>
+            </h1>
+            <p class="lede" data-i18n="hero.lede">
+              我的个人主页围绕三个长期目标展开：AI for Science、地球 online、AIGC + 赛博永生。
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#science">
+                <i data-lucide="rocket"></i>
+                <span data-i18n="hero.science">AI for Science</span>
+              </a>
+              <a class="button" href="#earth">
+                <i data-lucide="map-pin"></i>
+                <span data-i18n="hero.earth">地球地图</span>
+              </a>
+              <a class="button" href="#cyber">
+                <i data-lucide="bot"></i>
+                <span data-i18n="hero.cyber">赛博永生</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="cyber-orb" aria-hidden="true">
+            <div class="orb-core"></div>
+            <div class="orb-ring ring-a"></div>
+            <div class="orb-ring ring-b"></div>
+            <div class="orb-data">
+              <span>JINRAY.OS</span>
+              <strong>AI4S//EARTH_MAP//CYBER_MEMORY</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="section profile" id="profile">
+          <div class="section-heading">
+            <span data-i18n="profile.kicker">Profile</span>
+            <h2 data-i18n="profile.title">三个目标，就是我的个人操作系统</h2>
+          </div>
+          <div class="goal-strip">
+            <a href="#science">
+              <span>01</span>
+              <strong data-i18n="goal.science.short">AI for Science</strong>
+              <p data-i18n="goal.science.brief">让任何好想法都有机会落地为高质量科研成果。</p>
+            </a>
+            <a href="#earth">
+              <span>02</span>
+              <strong data-i18n="goal.earth.short">地球 online</strong>
+              <p data-i18n="goal.earth.brief">环游世界，体验全世界所有的自然风光。</p>
+            </a>
+            <a href="#cyber">
+              <span>03</span>
+              <strong data-i18n="goal.cyber.short">赛博永生</strong>
+              <p data-i18n="goal.cyber.brief">研究如何让精神世界复刻物质世界。</p>
+            </a>
+          </div>
+        </section>
+
+        <section class="section goal-section" id="science">
+          <div class="section-heading">
+            <span data-i18n="science.kicker">Goal 01</span>
+            <h2 data-i18n="science.title">AI for Science (AI4S)</h2>
+            <p data-i18n="science.text">
+              我希望让任何好的想法落地于科研，而不是局限于文章写作能力。未来的期刊发表门槛将被打破，真正重要的是问题意识、数据质量、方法设计和验证能力。
+            </p>
+          </div>
+
+          <div class="stack-grid">
+            <article>
+              <h3 data-i18n="stack.paper.title">Research Automation</h3>
+              <p data-i18n="stack.paper.text">Zotero-first 文献集成、PDF 读取、文献摘要、论文草稿生成、LaTeX / Markdown / DOCX 输出、REST API 服务。</p>
+              <div class="chips"><span>Zotero</span><span>PDF</span><span>LaTeX</span><span>API</span></div>
+            </article>
+            <article>
+              <h3 data-i18n="stack.data.title">Data / ML</h3>
+              <p data-i18n="stack.data.text">Python、R、Random Forest、XGBoost、SHAP、PDP、PCA、UMAP、Bayesian optimization，用于预测、解释和高维结构分析。</p>
+              <div class="chips"><span>Python</span><span>R</span><span>XGBoost</span><span>SHAP</span></div>
+            </article>
+            <article>
+              <h3 data-i18n="stack.geo.title">Geo / Remote Sensing</h3>
+              <p data-i18n="stack.geo.text">Google Earth Engine、ArcGIS、Sentinel-2、Landsat、NDVI/EVI 时间序列、分类制图和多源空间数据清洗。</p>
+              <div class="chips"><span>GEE</span><span>ArcGIS</span><span>Sentinel</span><span>Landsat</span></div>
+            </article>
+          </div>
+
+          <div class="research-grid">
+            <article>
+              <span>Research</span>
+              <h3 data-i18n="research.no2.title">NO₂、土壤氮循环与作物产量</h3>
+              <p data-i18n="research.no2.text">整合大气、土壤、气象、作物管理和县域产量数据，用机器学习和可解释分析理解跨界氮影响。</p>
+            </article>
+            <article>
+              <span>GeoAI</span>
+              <h3 data-i18n="research.greenhouse.title">全国温室识别与农业空间智能</h3>
+              <p data-i18n="research.greenhouse.text">基于 GEE、Landsat、Sentinel-2 和分类模型，构建面向农业土地利用监测的遥感工作流。</p>
+            </article>
+            <article>
+              <span>Crop Map</span>
+              <h3 data-i18n="research.wheat.title">强筋小麦 30 m 制图</h3>
+              <p data-i18n="research.wheat.text">利用 NDVI/EVI 时间序列、K-means 与随机森林识别混种区，服务作物类型精细制图。</p>
+            </article>
+            <article>
+              <span>ResearchDraft.ai</span>
+              <h3 data-i18n="research.agent.title">科研论文生成工作流</h3>
+              <p data-i18n="research.agent.text">把 idea 提交、文献检索、摘要生成、参考文献管理和多格式输出整合为可调用服务。</p>
+            </article>
+            <article>
+              <span>Multi-Agent ML</span>
+              <h3 data-i18n="research.potato.title">马铃薯病害早期检测</h3>
+              <p data-i18n="research.potato.text">整合 Sentinel-2、UAV、近地传感、ERA5 与 SoilGrids，构建多智能体模型识别病害发生前的细微信号，并把模型输出转化为管理建议。</p>
+            </article>
+            <article>
+              <span>Euclid VIS</span>
+              <h3 data-i18n="research.euclid.title">Euclid VIS AI-ready 表征</h3>
+              <p data-i18n="research.euclid.text">基于 DINOv2 Vision Transformer 将约 37.8 万个星系切图转化为统一 embedding，用于形态流形、少标签分类、异常检测和相似检索。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section goal-section" id="earth">
+          <div class="section-heading">
+            <span data-i18n="earth.kicker">Goal 02</span>
+            <h2 data-i18n="earth.title">地球 online</h2>
+            <p data-i18n="earth.text">徒步、滑雪、摄影、绘画和围棋不是装饰，它们构成我理解世界的感知系统：路线、风险、风景、策略、构图和复盘。</p>
+          </div>
+          <div class="earth-console">
+            <div class="globe-wrap">
+              <div id="globeViz" aria-label="Interactive visited places globe"></div>
+              <div class="globe-hint" data-i18n="earth.hint">拖动旋转地球，点击地点，在 Google Earth 中打开。</div>
+            </div>
+            <aside class="place-panel">
+              <div>
+                <span class="panel-label" data-i18n="earth.selected">Selected Node</span>
+                <h3 id="placeName">Beijing</h3>
+                <p id="placeMeta">China · 39.9042, 116.4074</p>
+              </div>
+              <a class="button primary" id="earthLink" href="https://earth.google.com/web/search/Beijing" target="_blank" rel="noreferrer">
+                <i data-lucide="external-link"></i>
+                <span data-i18n="earth.open">在 Google Earth 打开</span>
+              </a>
+              <div class="place-list" id="placeList"></div>
+            </aside>
+          </div>
+
+          <div class="hobby-board">
+            <article class="hobby-card active" data-hobby="hiking">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Mountain trail" />
+              <div><span>01</span><h3 data-i18n="hobby.hiking.title">徒步</h3></div>
+            </article>
+            <article class="hobby-card" data-hobby="ski">
+              <img src="https://images.unsplash.com/photo-1551524559-8af4e6624178?auto=format&fit=crop&w=900&q=80" alt="Skiing snow mountain" />
+              <div><span>02</span><h3 data-i18n="hobby.ski.title">滑雪</h3></div>
+            </article>
+            <article class="hobby-card" data-hobby="dive">
+              <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80" alt="Scuba diving underwater" />
+              <div><span>03</span><h3 data-i18n="hobby.dive.title">潜水</h3></div>
+            </article>
+            <article class="hobby-card" data-hobby="camera">
+              <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="Camera and travel" />
+              <div><span>04</span><h3 data-i18n="hobby.camera.title">摄影 / 绘画</h3></div>
+            </article>
+          </div>
+          <div class="hobby-detail">
+            <i data-lucide="activity"></i>
+            <p id="hobbyText" data-i18n="hobby.hiking.text">徒步像是给大脑做空间校准：路线、体能、天气、风险和风景都在同一张实时地图里。</p>
+          </div>
+        </section>
+
+        <section class="section goal-section" id="cyber">
+          <div class="section-heading">
+            <span data-i18n="cyber.kicker">Goal 03</span>
+            <h2 data-i18n="cyber.title">AIGC + 赛博永生</h2>
+            <p data-i18n="cyber.text">我关注的不只是自动回复，而是如何让记忆、偏好、表达方式、关系网络和创造力被持续保存、更新和再次生成。</p>
+          </div>
+
+          <div class="ability-grid">
+            <article class="ability-card">
+              <i data-lucide="brain-circuit"></i>
+              <h3 data-i18n="cyber.memory.title">长期记忆与人格建模</h3>
+              <p data-i18n="cyber.memory.text">从历史聊天和实时消息中构建可检索、可更新、可审计的个人记忆层，让 AI 不只是回答问题，而是理解语境。</p>
+            </article>
+            <article class="ability-card">
+              <i data-lucide="workflow"></i>
+              <h3 data-i18n="cyber.workflow.title">人在回路的工作流</h3>
+              <p data-i18n="cyber.workflow.text">默认保留人工确认，把 AI 放在协作者位置，而不是让它自动接管账号或越权行动。</p>
+            </article>
+            <article class="ability-card">
+              <i data-lucide="telescope"></i>
+              <h3 data-i18n="cyber.astro.title">高维表征与相似检索</h3>
+              <p data-i18n="cyber.astro.text">在天文数据中探索 Transformer、自监督表征学习、embedding manifold、异常检测和相似检索。</p>
+            </article>
+            <article class="ability-card">
+              <i data-lucide="cpu"></i>
+              <h3 data-i18n="stack.ai.title">AI / Agent</h3>
+              <p data-i18n="stack.ai.text">OpenAI-compatible API、Volcengine ARK、Claude、prompt workflow、tool calling、human-in-the-loop、long-term memory、local-first assistant。</p>
+            </article>
+          </div>
+
+          <div class="research-grid">
+            <article>
+              <span>AI Worker Clone</span>
+              <h3 data-i18n="cyber.worker.title">长期记忆型工作沟通助手</h3>
+              <p data-i18n="cyber.worker.text">从聊天历史与实时消息流构建长期记忆，生成上下文感知的回复草稿，并触发文稿类本地工作流。</p>
+            </article>
+            <article>
+              <span>World Model</span>
+              <h3 data-i18n="cyber.world.title">多模态世界模型与城市空间理解</h3>
+              <p data-i18n="cyber.world.text">融合卫星、街景、地图、众包地理信息和文本，构建可解释、不确定性感知、因果友好的空间表征，用来理解地点如何被观察、体验和使用。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section contact" id="contact">
+          <div>
+            <span class="eyebrow" data-i18n="contact.kicker">Contact</span>
+            <h2 data-i18n="contact.title">欢迎一起聊 AI agent、科研工具和地球副本计划</h2>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:xiejinhui22@mails.ucas.ac.cn">
+              <i data-lucide="mail"></i>
+              xiejinhui22@mails.ucas.ac.cn
+            </a>
+            <a href="mailto:xiejh_simlab@qq.com">
+              <i data-lucide="mail-plus"></i>
+              xiejh_simlab@qq.com
+            </a>
+            <a href="https://github.com/xiejhhhhhh" target="_blank" rel="noreferrer">
+              <i data-lucide="github"></i>
+              github.com/xiejhhhhhh
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
